@@ -1,0 +1,20 @@
+# Python Cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual Environments
+.venv/
+venv/
+env/
+
+# Environment Variables (Crucial for keeping API keys and PostgreSQL passwords safe)
+.env
+.env.*
+
+# UI Frameworks
+.streamlit/
+
+# OS Generated Files
+.DS_Store
+Thumbs.db
